@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Dialogs</string>
+    <string name="show_dialog">Show dialog</string>
+    <string name="the_entered_text_will_appear_here">The entered text will appear here</string>
+    <string name="enter_text">Enter text</string>
+    <string name="send">Send</string>
+    <string name="close">Close</string>
+    <string name="exit">Exit</string>
+</resources>
